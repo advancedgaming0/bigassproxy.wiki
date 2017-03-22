@@ -1,0 +1,1 @@
+this script works by pointing your browser through a proxy server(chosen by you) and then onward. However, in order for it to work properly you have to run the script before searching(to be fixed in a update)
